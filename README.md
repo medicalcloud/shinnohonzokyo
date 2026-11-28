@@ -2,7 +2,7 @@
 
 『神農本草經』（孫星衍・孫馮翼 輯、1799）の原文を、薬ごと・段落ごとの小さな単位に分け、資料間の異同（校異）・校訂、他の輯本・本草書・注釈書の対応する条（原文）、現代語訳（日本語・英語）と組み合わせたもの。人が読むためだけでなく、LLM が読みやすいことを目指して、1単位を1ファイルにし、ファイルの頭に機械で読める情報（YAML）を付けている。
 
-**現在の状況**：原文（全818単位）・校異・校訂・他の資料の条・注釈書（原文）と、訳の範囲の日本語訳・英訳ができている（2026-10-11）。姉妹編に[傷寒論](https://github.com/medicalcloud/shokanron)・[金匱要略](https://github.com/medicalcloud/kinkiyoryaku)・[黄帝内経](https://github.com/medicalcloud/koteidaikei)・[和剤局方](https://github.com/medicalcloud/wazaikyokuho)・[難経](https://github.com/medicalcloud/nangyo)・[薬徴](https://github.com/medicalcloud/yakucho)、[山海経](https://github.com/medicalcloud/sengaikyo)・[二十四史の医療の記事](https://github.com/medicalcloud/24shi)がある。
+**現在の状況**：原文（全818単位）・校異・校訂・他の資料の条・注釈書（原文）と、訳の範囲の日本語訳・英訳ができている（2026-10-11）。付録資料（05）の日本語訳も全153単位に付けた（2026-11-28）。日本語訳は、原文から訳し直した別の訳と突き合わせて、全818単位を二度確かめ直した（2026-11-29）。姉妹編に[傷寒論](https://github.com/medicalcloud/shokanron)・[金匱要略](https://github.com/medicalcloud/kinkiyoryaku)・[黄帝内経](https://github.com/medicalcloud/koteidaikei)・[和剤局方](https://github.com/medicalcloud/wazaikyokuho)・[難経](https://github.com/medicalcloud/nangyo)・[薬徴](https://github.com/medicalcloud/yakucho)、[山海経](https://github.com/medicalcloud/sengaikyo)・[二十四史の医療の記事](https://github.com/medicalcloud/24shi)がある。
 
 ## 構成
 
@@ -65,7 +65,7 @@ NN_篇/
 
 ## 訳の範囲
 
-日本語訳・英訳と解説は、薬の本文・《吳普本草》・《名醫》、卷頭の序錄・薬名の一覧・小計、卷末の序錄の文、附録に付ける。他の資料の条・注釈書・付録資料は原文だけ（後で訳を足せる形にしてある）。孫の考証（案）は、単位の `.ja.md` の「案の訳」に日本語訳を付けた（英訳なし、2026-10-31）。 4つの序（00）は日本語訳と解説だけを付けた（英訳なし、2026-10-30）。付録資料（05）のうち『百種録』の序・凡例、『読』の序・後叙・凡例（p001〜p031）も、日本語訳と解説だけを付けた（英訳なし、2026-10-31）。
+日本語訳・英訳と解説は、薬の本文・《吳普本草》・《名醫》、卷頭の序錄・薬名の一覧・小計、卷末の序錄の文、附録に付ける。他の資料の条・注釈書は原文だけ（後で訳を足せる形にしてある）。孫の考証（案）は、単位の `.ja.md` の「案の訳」に日本語訳を付けた（英訳なし、2026-10-31）。 4つの序（00）は日本語訳と解説だけを付けた（英訳なし、2026-10-30）。付録資料（05）のうち『百種録』の序・凡例、『読』の序・後叙・凡例（p001〜p031）も、日本語訳と解説だけを付けた（英訳なし、2026-10-31）。付録資料の残り（p032〜p153：『読』の薬の条と注、四巻本・通行本の序録と孫本にない薬の条）にも、日本語訳と解説だけを付けた（英訳なし、2026-11-28）。付録資料の原文は、同じ書の別の電子テキスト（Wikisource・殆知閣・Kanripo）と照らし、改めた字は各単位の【校訂】に記した。
 
 ## 権利とライセンス
 
